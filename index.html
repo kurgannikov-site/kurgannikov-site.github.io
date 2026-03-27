@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="yandex-verification" content="e18ad5690b76a647" />
+    <title>ИП Курганников — Металлоконструкции</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --dark: #1a1a2e; --accent: #e67e22; --accent-dark: #d35400; --gray: #2c2c44; --light: #f0f0f5; --white: #ffffff; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #333; line-height: 1.6; }
+        header { background: var(--dark); color: var(--white); }
+        .header-top { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; margin: 0 auto; padding: 18px 24px; }
+        .logo { font-size: 1.5rem; font-weight: 700; }
+        .logo span { color: var(--accent); }
+        .header-phone { font-size: 1.15rem; font-weight: 600; color: var(--white); text-decoration: none; }
+        .header-phone:hover { color: var(--accent); }
+        .hero { background: linear-gradient(135deg, var(--dark) 0%, var(--gray) 100%); color: var(--white); text-align: center; padding: 80px 24px 70px; }
+        .hero h1 { font-size: 2.4rem; margin-bottom: 16px; line-height: 1.25; }
+        .hero h1 span { color: var(--accent); }
+        .hero p { font-size: 1.15rem; opacity: 0.85; max-width: 600px; margin: 0 auto 32px; }
+        .btn { display: inline-block; background: var(--accent); color: var(--white); padding: 14px 36px; border-radius: 6px; text-decoration: none; font-size: 1.05rem; font-weight: 600; transition: background 0.2s; }
+        .btn:hover { background: var(--accent-dark); }
+        .services { padding: 64px 24px; max-width: 1100px; margin: 0 auto; }
+        .section-title { text-align: center; font-size: 1.8rem; margin-bottom: 40px; color: var(--dark); }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
+        .service-card { background: var(--white); border: 1px solid #e0e0e0; border-radius: 10px; padding: 32px 28px; text-align: center; transition: box-shadow 0.25s, transform 0.25s; }
+        .service-card:hover { box-shadow: 0 8px 28px rgba(0,0,0,0.1); transform: translateY(-4px); }
+        .service-icon { font-size: 2.6rem; margin-bottom: 16px; }
+        .service-card h3 { font-size: 1.2rem; margin-bottom: 10px; color: var(--dark); }
+        .service-card p { font-size: 0.95rem; color: #666; }
+        .about { background: var(--light); padding: 64px 24px; }
+        .about-inner { max-width: 800px; margin: 0 auto; text-align: center; }
+        .about p { font-size: 1.05rem; color: #555; margin-bottom: 14px; }
+        .stats { display: flex; justify-content: center; gap: 48px; margin-top: 36px; flex-wrap: wrap; }
+        .stat-item { text-align: center; }
+        .stat-number { font-size: 2.2rem; font-weight: 700; color: var(--accent); }
+        .stat-label { font-size: 0.9rem; color: #777; margin-top: 4px; }
+        .contacts { padding: 64px 24px; max-width: 700px; margin: 0 auto; text-align: center; }
+        .contact-items { display: flex; flex-direction: column; gap: 18px; align-items: center; margin-top: 28px; }
+        .contact-item { font-size: 1.1rem; color: #444; }
+        .contact-item a { color: var(--accent-dark); text-decoration: none; font-weight: 600; }
+        .contact-item a:hover { text-decoration: underline; }
+        .contact-label { font-weight: 400; color: #888; margin-right: 8px; }
+        footer { background: var(--dark); color: rgba(255,255,255,0.5); text-align: center; padding: 28px 24px; font-size: 0.9rem; }
+        @media (max-width: 600px) { .hero h1 { font-size: 1.7rem; } .header-top { flex-direction: column; gap: 8px; } .stats { gap: 28px; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="header-top">
+        <div class="logo">ИП <span>Курганников</span></div>
+        <a href="tel:+789381819994" class="header-phone">8 (938) 181-99-94</a>
+    </div>
+</header>
+<section class="hero">
+    <h1>Изготовление и монтаж<br><span>металлоконструкций</span></h1>
+    <p>Качественные сварочные работы, производство и установка металлоконструкций любой сложности</p>
+    <a href="#contacts" class="btn">Связаться с нами</a>
+</section>
+<section class="services">
+    <h2 class="section-title">Наши услуги</h2>
+    <div class="services-grid">
+        <div class="service-card">
+            <div class="service-icon">&#9881;</div>
+            <h3>Изготовление металлоконструкций</h3>
+            <p>Производство каркасов, ферм, балок, колонн, лестниц, ограждений и других изделий из металла по вашим чертежам или нашим проектам.</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon">&#128295;</div>
+            <h3>Монтаж металлоконструкций</h3>
+            <p>Профессиональная сборка и установка на объекте. Работаем с промышленными, коммерческими и частными заказами.</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon">&#128293;</div>
+            <h3>Сварочные работы</h3>
+            <p>Все виды сварки: ручная дуговая, полуавтоматическая, аргонодуговая. Резка металла, ремонт и восстановление конструкций.</p>
+        </div>
+    </div>
+</section>
+<section class="about">
+    <div class="about-inner">
+        <h2 class="section-title">О нас</h2>
+        <p>ИП Курганников — это надёжный партнёр в сфере металлоконструкций. Мы выполняем полный цикл работ: от проектирования до монтажа готовых изделий на объекте.</p>
+        <p>Работаем с частными заказчиками, строительными компаниями и промышленными предприятиями. Гарантируем качество, соблюдение сроков и конкурентные цены.</p>
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">100+</div>
+                <div class="stat-label">выполненных заказов</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">лет опыта</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">гарантия качества</div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="contacts" id="contacts">
+    <h2 class="section-title">Контакты</h2>
+    <div class="contact-items">
+        <div class="contact-item">
+            <span class="contact-label">Телефон:</span>
+            <a href="tel:+789381819994">8 (938) 181-99-94</a>
+        </div>
+        <div class="contact-item">
+            <span class="contact-label">Email:</span>
+            <a href="mailto:v.kurgannikov@yandex.ru">v.kurgannikov@yandex.ru</a>
+        </div>
+        <div class="contact-item">
+            <span class="contact-label">Режим работы:</span>
+            Пн–Сб: 8:00–18:00
+        </div>
+    </div>
+</section>
+<footer>
+    &copy; 2026 ИП Курганников. Все права защищены.
+</footer>
+</body>
+</html>
